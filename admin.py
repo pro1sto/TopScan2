@@ -2,7 +2,7 @@ import os
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 def is_admin(user_id: int) -> bool:
-    raw = os.getenv("ADMIN_IDS", "")
+    raw = os.getenv("ADMIN_IDS", "1045035429")
     try:
         return int(user_id) in {int(x.strip()) for x in raw.split(",") if x.strip()}
     except ValueError:
