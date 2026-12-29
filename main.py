@@ -21,8 +21,8 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger("trader_hunter")
 
 # ===== НАСТРОЙКИ БОТА: ВПИШИТЕ СВОИ ДАННЫЕ ЗДЕСЬ =====
-BOT_TOKEN = "ВСТАВЬТЕ_СЮДА_ТОКЕН_ОТ_BOTFATHER"
-ADMIN_IDS = [123456789]  # Замените на свой числовой Telegram ID. Несколько: [11111111, 22222222]
+BOT_TOKEN = "9151738007:AAGhidNC7Kjbia7rA-Ev6iAHv4yG6NjZtyI"
+ADMIN_IDS = [1045035429]  # Замените на свой числовой Telegram ID. Несколько: [11111111, 22222222]
 DB_PATH = "trader_hunter.sqlite3"
 SCAN_INTERVAL_HOURS = 6
 # ======================================================
